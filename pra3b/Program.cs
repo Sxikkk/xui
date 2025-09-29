@@ -12,6 +12,7 @@
         static void IGOR()
         {
             Console.WriteLine("IA IGOR");
+        asdasdas
         }
     }
 }
