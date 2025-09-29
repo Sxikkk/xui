@@ -5,7 +5,13 @@
         static void Main(string[] args)
         {
             Console.WriteLine("Hello, World!");
-            Console.WriteLine("CUMZONE");gsdfgdf
+            Console.WriteLine("XUI I CHLENS");
+            IGOR();
+        }
+
+        static void IGOR()
+        {
+            Console.WriteLine("IA IGOR");
         }
     }
 }
